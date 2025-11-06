@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd todolist && pnpm run build",
+  "outputDirectory": "todolist/.next",
+  "installCommand": "cd todolist && pnpm install"
+}
+
